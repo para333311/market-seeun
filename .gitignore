@@ -32,3 +32,7 @@ node_modules/
 # ── 백업 파일 (덮어쓰기 전 자동 백업본) ──
 *_backup_*.py
 *_backup.txt
+
+# 연금저축 설명회 자료 (사내 전용 — 커밋하지 않는다)
+pension/*
+!pension/.gitkeep
