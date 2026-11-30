@@ -36,3 +36,7 @@ node_modules/
 # 연금저축 설명회 자료 (사내 전용 — 커밋하지 않는다)
 pension/*
 !pension/.gitkeep
+
+# 센노트 서식 시안 (사내 전용 — 증권사 리서치 인용 포함)
+senote/*
+!senote/.gitkeep
